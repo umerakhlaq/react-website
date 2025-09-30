@@ -4,7 +4,7 @@ import Product from "./Product";
 import Feature from "./feature";
 import Footer from "./footer";
 import Company from "./Company";
-
+import Marketplace from "./MarketPlace";
 export default function NavbarHero() {
   const [isMobileMenuOpen, setIsMobileMenuOpen] = useState(false);
 
@@ -210,7 +210,7 @@ export default function NavbarHero() {
       </div>
   <Product />
   <Feature />
-         {/* <Marketplace /> */}
+         <Marketplace />
   <Company />
             <Contact /> 
        <Footer />
